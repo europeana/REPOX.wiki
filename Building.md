@@ -7,7 +7,7 @@ The command to build it is:
 
 Please check how to configure the configuration files in the corresponding page, before building.
 
-####Profiles####  
+####Profiles  
 Repox has several profiles, used for building, generation of files or integrating configurations.
 
 1. `production`
