@@ -1,5 +1,4 @@
 - [Home](https://github.com/europeana/REPOX/wiki) 
 - [Building](https://github.com/europeana/REPOX/wiki/Building) 
-  - [Test value](https://github.com/europeana/REPOX/wiki) 
 - [Using configuration files](https://github.com/europeana/REPOX/wiki/Using-configuration-files) 
 - [5 minutes setup](https://github.com/europeana/REPOX/wiki/5-minutes-setup)
