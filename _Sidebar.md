@@ -1,4 +1,4 @@
 - [Home](https://github.com/europeana/REPOX/wiki) 
-- [Building to production](https://github.com/europeana/REPOX/wiki/Building-to-production) 
+- [Building](https://github.com/europeana/REPOX/wiki/Building-to-production) 
   - [Test value](https://github.com/europeana/REPOX/wiki) 
 - [Using configuration files](https://github.com/europeana/REPOX/wiki/Using-configuration-files) 
