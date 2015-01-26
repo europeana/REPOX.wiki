@@ -1,5 +1,4 @@
-- Home
-- Page1
-  - Page.1.1
-  - [an example](http://example.com/ "Title")
-- Page2
+- [Home](https://github.com/europeana/REPOX/wiki) 
+- [Page1](https://github.com/europeana/REPOX/wiki) 
+  - [Page1.1](https://github.com/europeana/REPOX/wiki) 
+- [Page2](https://github.com/europeana/REPOX/wiki) 
