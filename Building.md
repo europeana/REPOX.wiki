@@ -1,7 +1,7 @@
 ###Building Repox###
 - - -
 Repox is a maven project and can be easily build by building the root project where the parent pom is.  
-Before building make sure your configuration is updated, please check the configuration page.
+Before building make sure your configuration is updated, please check the configuration page.  
 The command to build it is:
 
 &nbsp;&nbsp;&nbsp;&nbsp; `clean install -Pproduction`  
