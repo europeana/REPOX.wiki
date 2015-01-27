@@ -8,7 +8,7 @@ This will provide you with the steps needed to effectively retrieve, build and d
 5. Create a user with password and give it access to the above schema
 6. Clone Repox from github
 7. Open the `configuration.properties` in `repox-resources` module at `/src/main/resources`
-8. Edit you database information in the file  
+8. Edit your database information in the file  
 9. Edit the Directory paths inside the file and make sure these directories are writable from tomcat
 10. Edit your repox administrator email information
 11. Build the root module `repox-system` with the maven command `clean install -Pproduction`
