@@ -14,4 +14,4 @@ This will provide you with the steps needed to effectively retrieve, build and d
 11. Build the root module `repox-system` with the maven command `clean install -Pproduction`
 12. Copy the generated `.war` file from the target directory in the module `repox-gui` to your tomcat `webapps` directory
 13. Start tomcat
-14. Enter your Url to a browser `http://yourhost:yourport/repox-war-name/`
+14. Enter your Url in a browser `http://yourhost:yourport/repox-war-name/`
