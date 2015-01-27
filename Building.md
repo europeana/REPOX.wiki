@@ -1,6 +1,7 @@
 ###Building Repox###
 - - -
 Repox is a maven project and can be easily build by building the root project where the parent pom is.
+Before building make sure your configuration is updated, please check the configuration page.
 The command to build it is:
 
 &nbsp;&nbsp;&nbsp;&nbsp; `clean install -Pproduction`  
@@ -30,5 +31,5 @@ Repox has several profiles, used for building, generation of files or integratin
     Repox uses swagger 2.0 for documenting the REST API of `repox-server-rest-jersey`. 
     This profile is bound to the `generate-resources`.  
     &nbsp;&nbsp;&nbsp;&nbsp; `generate-resources -Pgenerate-doc`  
-It is used only for the `repoc-server-rest-jersey` module to generate the documentation in .json files and will generate them for you under `src/main/webapp/doc/`. The applicable url and document locations can be edited in the `pom.xml` of the module.
-    Repox uses Server integration that dynamically provides JSON at runtime so this profile is only used if someone wants for some reason to generate the files separately.
+It is used only for the `repox-server-rest-jersey` module to generate the Swagger documentation of the REST API in .json files and will generate them for you under `src/main/webapp/doc/`. The applicable url and document locations can be edited in the `pom.xml` of the module.
+    Repox uses Server integration that dynamically provides JSON at runtime so this profile is only used if someone wants for some reason to generate and extract .json documentation files separately.
