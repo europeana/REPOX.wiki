@@ -3,7 +3,7 @@
 Repox has services as a Repox gui, OAI Handler, REST API etc.  
 
 1. Accessing the Repox GUI  
-&nbsp;&nbsp;&nbsp;&nbsp;After the repox build is completed and the `repox-name.war` file is deployed, the Repox GUI can be accessed from the browser using the context `/repox-name`.  
+&nbsp;&nbsp;&nbsp;&nbsp;After the repox build is completed and the `repox-name.war` file is deployed, the Repox GUI can be accessed from the browser using the context `/repox-name`. Default username: `admin`, password: `admin` .  
 
 2. Accessing the OAI Handler  
 &nbsp;&nbsp;&nbsp;&nbsp;The OAI Handler of the OAI server embedded in Repox can be accessed with the context `/OAIHandler`  
