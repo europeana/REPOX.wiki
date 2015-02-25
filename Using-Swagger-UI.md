@@ -27,3 +27,6 @@ This customised Swagger UI has a username and a password field so it can access 
 Sample username = `temporary`  
 Sample password = `temporary`
 
+
+**Example of the homepage:**  
+![Swagger Homepage](https://github.com/europeana/REPOX/blob/master/resources/src/main/resources/swagger-ui-images/Homepage.png)
