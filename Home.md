@@ -1,4 +1,4 @@
 Welcome to the REPOX wiki!
 - - - 
 !__Caution__  
-Information on the wiki might not be always up to date.
+Information on the wiki might not always be up to date.
