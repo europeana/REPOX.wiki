@@ -1,7 +1,7 @@
 ###Repox configuration###
 - - -
 To deploy Repox successfully one needs to have the configuration correctly in place.  
-The most important file for defining configurations is the `configuration.properties` file located in the `repox-resources` module.  
+The most important file for defining configurations is the `configuration.properties` file located in the `repox-resources` module. Second very important is the `web.xml` file located in the `repox-gui` sub-module under the path `src/main/webapp/WEB-INF`.  
 
 There are two ways of having a configuration file:  
   
