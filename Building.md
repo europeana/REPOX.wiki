@@ -6,7 +6,8 @@ The command to build it is:
 
 &nbsp;&nbsp;&nbsp;&nbsp; `clean install -Pproduction`  
 
-Please check how to configure the configuration files in the corresponding page, before building.
+Please check how to configure the configuration files in the corresponding page, before building.  
+If the Swagger UI is going to be used, please check the Swagger wikipage for how to set it up.  
 
 ####Profiles  
 Repox has several profiles, used for building, generation of files or integrating configurations.
