@@ -15,4 +15,4 @@ Repox has services as a Repox gui, OAI Handler, REST API etc.
 &nbsp;&nbsp;&nbsp;&nbsp;Repox has a customised embedded Swagger UI which is used for a fast testing tool of the Repox REST API and is available through the context `/repox/gui/index.html`  
 
 5. Accessing the Swagger dynamic generation of JSON  
-&nbsp;&nbsp;&nbsp;&nbsp;Swagger provides server integration for dynamically generate Swagger documented JSON files and can be seen at the context `/repox/rest/api-docs`
+&nbsp;&nbsp;&nbsp;&nbsp;Swagger provides server integration for dynamically generate Swagger documented JSON files and can be seen at the context `/repox/rest/swagger.json`
