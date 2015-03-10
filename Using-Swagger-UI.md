@@ -1,6 +1,6 @@
 ###Swagger UI###
 - - -
-Repox has a embedded a customised version of Swagger UI for REST API documentation and easy using through it's interface.  
+Repox has a embedded a customised version of Swagger UI for REST API documentation and easy using through it's interface. The Swagger Specification is on version 2.0.  
 
 To setup the Swagger-UI url's you have to update the class `/repox-server-rest-jersey/src/main/java/org/theeuropeanlibrary/repox/rest/configuration/JerseyConfig.java`. What you need to update before building repox is the following section:
 
