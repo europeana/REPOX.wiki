@@ -6,7 +6,7 @@ The most important file for defining configurations is the `configuration.proper
 There are two ways of having a configuration file:  
   
 1. The first one is by updating the configuration properties of the file located in `repox-resources`.  
-2. The other option is to copy the `configuration-properties` file from the `repox-resources` module in an other location and modify it accordingly. After that, when deploying Repox in a servlet container you need to declare the JVM system variable `repox.conf.dir` of the directory where the required `configuration.properties` file is located, like so `repox.conf.dir=/path/to/configuration/dir` (this applies also for the oaicat.properties file). Repox then will use this configuration file and bypass the one from `repox-resources`.
+2. The other option is to copy the `configuration.properties` file from the `repox-resources` module in an other location and modify it accordingly. After that, when deploying Repox in a servlet container you need to declare the JVM system variable `repox.conf.dir` of the directory where the required `configuration.properties` file is located, like so `repox.conf.dir=/path/to/configuration/dir` (this applies also for the oaicat.properties file). Repox then will use this configuration file and bypass the one from `repox-resources`.
 
 Example to setup the JVM system variable and run tomcat:  
   
