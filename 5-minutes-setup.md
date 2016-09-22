@@ -5,7 +5,7 @@ This will provide you with the steps needed to effectively retrieve, build and d
 1. Download and install tomcat
 3. Install a postgres service
 4. Add a simple postgres database
-5. Create a user with password and give it access to the above schema
+5. Create a user with password and give it access to the above dabase
 6. Clone Repox from github
 7. Open the `configuration.properties` in `repox-resources` module at `/src/main/resources`
 8. Edit your database information in the `configuration.properties`  
